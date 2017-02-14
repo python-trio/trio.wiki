@@ -2,6 +2,11 @@ Some documents that we've found interesting and inspiring. Feel free to add to t
 
 * [Some thoughts on asynchronous API design in a post async/await world](https://vorpus.org/blog/some-thoughts-on-asynchronous-api-design-in-a-post-asyncawait-world/) – The blog post that started it all.
 
+* More theoretically-oriented threads on our issue tracker:
+
+  * [Alternative scheduling models](https://github.com/njsmith/trio/issues/32)
+  * [Should our locks (and semaphores, queues, etc.) be fair?](https://github.com/njsmith/trio/issues/54)
+
 * [Asynchronous Everything (Joe Duffy)](http://joeduffyblog.com/2015/11/19/asynchronous-everything/) – Discusses the design of and experiences with async/await in "[Midori](http://joeduffyblog.com/2015/11/03/blogging-about-midori/)", an experimental language and OS developed at Microsoft (and AFAICT where async/await started before jumping into C#! but it turns out that their design is actually more similar to Python than C#'s in some key ways...). Don't miss the "challenges" section at the end – I thought the discussion of scheduling was particularly interesting.
 
 * [.NET 4 Cancellation](https://blogs.msdn.microsoft.com/pfxteam/2009/05/22/net-4-cancellation-framework/) – discusses an approach to cancellation based on reified "cancellation tokens", which allows interesting kinds of flexibility. (Also of interest: [how the CLR deals with multiple exceptions from parallel tasks](https://msdn.microsoft.com/en-us/magazine/ee321571.aspx); [the CLR concepts of attached  and detached tasks](https://msdn.microsoft.com/en-us/library/dd997417(v=vs.110).aspx))
