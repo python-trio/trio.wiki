@@ -32,3 +32,5 @@ Some documents that we've found interesting and inspiring. Feel free to add to t
 * [Asynchronous Exceptions in Practice](https://simonmar.github.io/posts/2017-01-24-asynchronous-exceptions.html) – short article about asynchronous cancellation in Haskell. Not very directly relevant, because Python doesn't have async cancellation (except for `KeyboardInterrupt`) and isn't functional/pure, but an interesting perspective from another part of the computing universe.
 
 * Rich Felker's blog posts on pthread cancellation: [1](http://ewontfix.com/2/), [2](http://ewontfix.com/4/), [3](http://ewontfix.com/5/), [4](http://ewontfix.com/6/). The details are all totally different because C, but the overall semantics and issues are remarkably similar.
+
+* [go channels are bad and you should feel bad](http://www.jtolds.com/writing/2016/03/go-channels-are-bad-and-you-should-feel-bad/) – ignore the name, it's an interesting critique of go channels from the perspective of Hoare's CSP
