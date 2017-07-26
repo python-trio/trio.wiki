@@ -13,11 +13,19 @@ Some documents that we've found interesting and inspiring. Feel free to add to t
 
 * [The Go `context` pattern](https://blog.golang.org/context) is also an obvious influence on Trio's cancellation design.
 
-* [The Zen of Erlang](http://ferd.ca/the-zen-of-erlang.html) – Excellent overview of the "Erlang philosophy" for building concurrent systems, and how the different design ideas fit together.
+* Erlang and supervisors and "let it crash":
 
-* [Who supervises the supervisors? (Learn you some Erlang for great good)](http://learnyousomeerlang.com/supervisors) – A tutorial introduction to Erlang supervisors that goes into more detail about how the actual APIs look and are used. Extremely worthwhile, and Erlang supervisors are obviously a huge influence on Trio's task spawning APIs.
+  * [The Zen of Erlang](http://ferd.ca/the-zen-of-erlang.html) – Excellent overview of the "Erlang philosophy" for building concurrent systems, and how the different design ideas fit together.
 
-* [Riak and Erlang/OTP (The Architecture of Open-Source Applications)](http://www.aosabook.org/en/riak.html) – Riak is a robust distributed database written in Erlang; this article talks about how its put together. Good example of how the ideas described in the papers above are applied in practice.
+  * [Who supervises the supervisors? (Learn you some Erlang for great good)](http://learnyousomeerlang.com/supervisors) – A tutorial introduction to Erlang supervisors that goes into more detail about how the actual APIs look and are used. Extremely worthwhile, and Erlang supervisors are obviously a huge influence on Trio's task spawning APIs.
+
+  * [Riak and Erlang/OTP (The Architecture of Open-Source Applications)](http://www.aosabook.org/en/riak.html) – Riak is a robust distributed database written in Erlang; this article talks about how its put together. Good example of how the ideas described in the papers above are applied in practice.
+
+  * [Proposal to add backoff to Erlang supervisor restarts](https://github.com/erlang/otp/pull/1287)
+
+  * [It's about the guarantees](http://ferd.ca/it-s-about-the-guarantees.html) – an argument for why they shouldn't add backoff. It doesn't make much sense to me, but maybe I don't get it.
+
+  * [Supervisor docs 1](http://erlang.org/doc/man/supervisor.html), [Supervisor docs 2](http://erlang.org/doc/design_principles/sup_princ.html)
 
 * [Locking in WebKit](https://webkit.org/blog/6161/locking-in-webkit/); [parking_lot.rs](https://amanieu.github.io/parking_lot/parking_lot/index.html) – the inspiration for `trio.hazmat.ParkingLot`.
 
