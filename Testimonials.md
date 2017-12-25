@@ -4,4 +4,6 @@ At some point I guess we should make a proper page of these, or highlight some o
 
 * https://github.com/python-trio/trio/issues/369#issuecomment-350393464
 
+* https://gitter.im/python-trio/general?at=5a3fd7d60163b02810748f78
+
 Feel free to add more :-)
