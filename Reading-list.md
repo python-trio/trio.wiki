@@ -50,3 +50,8 @@ Some documents that we've found interesting and inspiring. Feel free to add to t
 * [Kill-Safe Synchronization Abstractions](https://www.cs.utah.edu/plt/kill-safe/): haven't read this yet, but it seems potentially very relevant to some issues we run into around cancellation.
 
 * [Deconstructing Deferred](https://docs.google.com/document/d/10WOZgLQaYNpOrag-eTbUm-JUCCfdyfravZ4qSOQPg1M/edit#): Guido's review+critique of twisted Deferreds
+
+* Independent re-inventions of some of the core "nursery" ideas (both predate Trio, but I wasn't aware of them):
+
+  * [`rayon::scope`](https://docs.rs/rayon/0.9.0/rayon/fn.scope.html)
+  * [Structured Concurrency](http://250bpm.com/blog:71) – Martin Sústrik (his other blog posts around then are also interesting and relevant, though I think he overestimates the value of channels – he notes somewhere he hasn't actually used them, and is trusting the Go docs: [Getting rid of state machines (I)](http://250bpm.com/blog:69), [Getting rid of state machines (II)](http://250bpm.com/blog:70), [Select statement considered harmful](http://250bpm.com/blog:72), [Footnotes to "select statement considered harmful"](http://250bpm.com/blog:73))
