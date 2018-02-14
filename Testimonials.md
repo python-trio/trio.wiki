@@ -6,4 +6,6 @@ At some point I guess we should make a proper page of these, or highlight some o
 
 * https://gitter.im/python-trio/general?at=5a3fd7d60163b02810748f78
 
+* https://gitter.im/python-trio/general?at=5a82f717ce68c3bc747efe51
+
 Feel free to add more :-)
