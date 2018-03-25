@@ -10,4 +10,6 @@ At some point I guess we should make a proper page of these, or highlight some o
 
 * https://github.com/python-trio/trio/issues/449#issuecomment-367796899
 
+* https://gitter.im/python-trio/general?at=5ab8242f2b9dfdbc3a1fe9b1
+
 Feel free to add more :-)
