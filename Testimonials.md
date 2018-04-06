@@ -12,4 +12,6 @@ At some point I guess we should make a proper page of these, or highlight some o
 
 * https://gitter.im/python-trio/general?at=5ab8242f2b9dfdbc3a1fe9b1
 
+* https://gitter.im/python-trio/general?at=5ac72a39c574b1aa3e71912a
+
 Feel free to add more :-)
