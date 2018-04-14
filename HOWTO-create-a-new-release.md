@@ -12,7 +12,7 @@ Things to do for releasing:
   * update version number
     * increment as per Semantic Versioning rules
     * remove `+dev` tag
-    * commit it
+  * commit it
 * prepare pull request to "release" branch
 * announce PR on gitter
   * wait for feedback
