@@ -55,3 +55,5 @@ Some documents that we've found interesting and inspiring. Feel free to add to t
 
   * [`rayon::scope`](https://docs.rs/rayon/0.9.0/rayon/fn.scope.html)
   * [Structured Concurrency](http://250bpm.com/blog:71) – Martin Sústrik (his other blog posts around then are also interesting and relevant, though I think he overestimates the value of channels – he notes somewhere he hasn't actually used them, and is trusting the Go docs: [Getting rid of state machines (I)](http://250bpm.com/blog:69), [Getting rid of state machines (II)](http://250bpm.com/blog:70), [Select statement considered harmful](http://250bpm.com/blog:72), [Footnotes to "select statement considered harmful"](http://250bpm.com/blog:73))
+
+* [Pull > Push: Please stop polluting our imperative languages with pure concepts, or: Monads considered harmful](https://www.youtube.com/watch?v=449j7oKQVkc) – interesting talk by Ron Pressler arguing that use of monadic tricks like futures are a poor match to imperative languages
