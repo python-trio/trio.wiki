@@ -14,6 +14,6 @@ At some point I guess we should make a proper page of these, or highlight some o
 
 * "Clustree is now using trio in production in a externally facing product" – https://gitter.im/python-trio/general?at=5ac72a39c574b1aa3e71912a
 
-* Kenneth Reitz discovers Trio's control-C handling: https://gitter.im/python-trio/general?at=5aae466afa066c532542685f
+* Kenneth Reitz discovers Trio's control-C handling: "trio is really great: re ctrl-c. twisted frustrated the hell out of me after getting used to that. Ctrl-C for humans™" – https://gitter.im/python-trio/general?at=5aae466afa066c532542685f
 
 Feel free to add more :-)
