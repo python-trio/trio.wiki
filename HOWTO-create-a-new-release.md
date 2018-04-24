@@ -21,7 +21,7 @@ Things to do for releasing:
 * acknowledge the release PR
 * tag with vVERSION
 * push to PyPI
-  * `python3 setup.py sdist upload`
+  * `python3 setup.py sdist bdist_wheel upload`
 * announce on gitter
 * update version number
   * simply add `+dev` tag
