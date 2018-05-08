@@ -1,6 +1,6 @@
 At some point I guess we should make a proper page of these, or highlight some of them in the README or something? For now I'm just making this page to collect kind words about trio so they don't get lost:
 
-* "trio on the other hand achieved of bringing simplicity to complex things which is what Python should all be about" – https://github.com/python-trio/pytest-trio/issues/14#issuecomment-350454257
+* "Since you are here, I want to really thank you for the amazing job you've done on trio [...] I've been fighting a lot with asyncio which really made me fell like it's not a pythonic library, trio on the other hand achieved of bringing simplicity to complex things which is what Python should all be about" – https://github.com/python-trio/pytest-trio/issues/14#issuecomment-350454257
 
 * "Trio is excellent, the documentation as well" – https://github.com/python-trio/trio/issues/369#issuecomment-350393464
 
