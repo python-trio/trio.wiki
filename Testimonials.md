@@ -16,4 +16,6 @@ At some point I guess we should make a proper page of these, or highlight some o
 
 * Kenneth Reitz discovers Trio's control-C handling: "trio is really great: re ctrl-c. twisted frustrated the hell out of me after getting used to that. Ctrl-C for humans™" – https://gitter.im/python-trio/general?at=5aae466afa066c532542685f
 
+* "Hi, I've just found Trio 2 days ago, and I've joined to say that I've fallen in love with it :D" – https://gitter.im/python-trio/general?at=5af2257440f24c43046238b4
+
 Feel free to add more :-)
