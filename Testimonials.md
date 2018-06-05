@@ -18,4 +18,6 @@ At some point I guess we should make a proper page of these, or highlight some o
 
 * "Hi, I've just found Trio 2 days ago, and I've joined to say that I've fallen in love with it :D" – https://gitter.im/python-trio/general?at=5af2257440f24c43046238b4
 
+* "I like trio very much~ It’s friendly and beautiful" – https://gitter.im/python-trio/general?at=5b16b521a45f930a6502ad30
+
 Feel free to add more :-)
