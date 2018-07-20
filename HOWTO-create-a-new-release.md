@@ -6,12 +6,12 @@ Things to do for releasing:
 * check for deprecations "long enough ago" (two months or two releases, whichever is longer)
   * remove affected code
 * Do the actual release changeset
-  * Run `towncrier`
-    * review history change
-    * `git rm` changes
   * update version number
     * increment as per Semantic Versioning rules
     * remove `+dev` tag
+  * Run `towncrier`
+    * review history change
+    * `git rm` changes
   * commit it
 * prepare pull request to "release" branch
 * announce PR on gitter
