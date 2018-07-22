@@ -20,4 +20,6 @@ At some point I guess we should make a proper page of these, or highlight some o
 
 * "I like trio very much~ It’s friendly and beautiful" – https://gitter.im/python-trio/general?at=5b16b521a45f930a6502ad30
 
+* this amazing testimonial from Donald Stufft: https://gitter.im/python-trio/general?at=5b53f400e06d7e74099420fb (if the code does succeed as part of the pypi production stack then we should write this up as like, a tiny little case study or something)
+
 Feel free to add more :-)
