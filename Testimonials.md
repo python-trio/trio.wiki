@@ -24,4 +24,6 @@ At some point I guess we should make a proper page of these, or highlight some o
 
 * "I should congratulate you; the codebase is really nice, and the people even more so!" – https://github.com/python-trio/trio/pull/575#issuecomment-411313692
 
+* "finally got a chance to write some code with Trio-- most fun I've had with concurrency since never! No callbacks, almost no locking, no explicitly maintained context and associated state machines, no task lifetime obscurity, no manual plumbing of cancellations, no errors dropped on the floor, no shutdown hiccups. Rename it TriØ." – https://gitter.im/python-trio/general?at=5b70486f637ee66082dde38b
+
 Feel free to add more :-)
