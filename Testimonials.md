@@ -28,4 +28,8 @@ At some point I guess we should make a proper page of these, or highlight some o
 
 * "Awesome concurrency library! I almost gave up on trying to use concurrency in Python. But Trio inspired me to stick with it." – https://github.com/python-trio/trio/issues/618
 
+* "i used to use twisted and tornado, so trio was a refreshing surprise in how succinct the code could be" – https://gitter.im/python-trio/general?at=5b85fc927649b9063e1b2dcf
+
+* "I've been studying trio for a while now and boy, it is a breath of fresh air -- in terms of API design, documentation and even in the clarity of design (and code) it brings to me. Thank you @njsmith for your fantastic explanations in your blogs and in the docs." – https://github.com/python-trio/trio/issues/635
+
 Feel free to add more :-)
