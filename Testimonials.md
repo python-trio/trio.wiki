@@ -32,4 +32,6 @@ At some point I guess we should make a proper page of these, or highlight some o
 
 * "I've been studying trio for a while now and boy, it is a breath of fresh air -- in terms of API design, documentation and even in the clarity of design (and code) it brings to me. Thank you @njsmith for your fantastic explanations in your blogs and in the docs." – https://github.com/python-trio/trio/issues/635
 
+* "I tried the built-in asyncio, twisted, curio, PodSixNet / This is the only one I have been able to grok so far. Very happy about that" – https://gitter.im/python-trio/general?at=5bb16d835af4853068408dfb
+
 Feel free to add more :-)
