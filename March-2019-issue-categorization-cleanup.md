@@ -5,6 +5,7 @@ This is an attempt to systematically categorize old issues and close those which
   * https://github.com/python-trio/trio/issues/59 - maybe fix fail_after letting other exceptions preempt TooSlowError
   * https://github.com/python-trio/trio/issues/151 - should you be able to get KeyboardInterrupt at a shielded checkpoint?
   * https://github.com/python-trio/trio/issues/147 - graceful shutdown support
+  * https://github.com/python-trio/trio/issues/44 - make it easier to tell where a Cancelled exception came from
 * Thread usability improvements
   * https://github.com/python-trio/trio/issues/178 - make run_sync_in_worker_thread propagate contextvars?
   * 
