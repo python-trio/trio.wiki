@@ -124,3 +124,4 @@ This is an attempt to systematically categorize old issues and close those which
   * https://github.com/python-trio/trio/issues/213 - create a vulnerability reporting procedure
   * https://github.com/python-trio/trio/issues/220 - automated release tooling
   * https://github.com/python-trio/trio/issues/274 - clean up our test layout
+  * https://github.com/python-trio/trio/issues/500 - define and document our deprecation policy
