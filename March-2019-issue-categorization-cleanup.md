@@ -1,4 +1,4 @@
-This is an attempt to systematically categorize old issues and close those which are no longer relevant. Issues below #400 have been processed so far. Please check with oremanj before adding more.
+This is an attempt to systematically categorize old issues and close those which are no longer relevant. Issues below #500 have been processed so far. Please check with oremanj before adding more.
 
 * Cancellation improvements
   * https://github.com/python-trio/trio/issues/58 - eliminate quadratic behavior
@@ -7,18 +7,23 @@ This is an attempt to systematically categorize old issues and close those which
   * https://github.com/python-trio/trio/issues/147 - graceful shutdown support
   * https://github.com/python-trio/trio/issues/44 - make it easier to tell where a Cancelled exception came from
   * https://github.com/python-trio/trio/issues/285 - optionally save the Cancelled traceback
+  * https://github.com/python-trio/trio/issues/455 - cancelled `__aexit__` handlers eat exceptions
 * Making it easier to write/compose atomic blocking operations
   * https://github.com/python-trio/trio/issues/315 - should we call the abort_fn when rescheduling in general?
   * https://github.com/python-trio/trio/issues/242 - strategy for "nowait" and "select" operations
 * MultiError
   * https://github.com/python-trio/trio/issues/204 - async catch() handlers?
   * https://github.com/python-trio/trio/issues/205 - better traceback formatting for IPython
+  * https://github.com/python-trio/trio/issues/405 - use native traceback mutation where available
+  * https://github.com/python-trio/trio/issues/408 - catch() should take an exception type
+  * https://github.com/python-trio/trio/issues/416 - track preempted exceptions somehow
 * Thread usability improvements
   * https://github.com/python-trio/trio/issues/178 - make run_sync_in_worker_thread propagate contextvars?
   * https://github.com/python-trio/trio/issues/323 - BlockingTrioPortal better support for async CMs
 * Low-level event loop improvements
   * https://github.com/python-trio/trio/issues/40 - IOCP/kqueue monitor improvements
   * https://github.com/python-trio/trio/issues/399 - support interoperating with Qt / other GUI event loops
+  * https://github.com/python-trio/trio/issues/475 - convert lowest-level I/O primitives from global functions to methods
   * Windows
     * https://github.com/python-trio/trio/issues/52 - use IOCP instead of select
     * https://github.com/python-trio/trio/issues/26 - think about IOCP usability
@@ -28,6 +33,7 @@ This is an attempt to systematically categorize old issues and close those which
     * https://github.com/python-trio/trio/issues/45 - sendfile
     * https://github.com/python-trio/trio/issues/219 - native async file I/O, where applicable
     * https://github.com/python-trio/trio/issues/279 - high-level interface for serving UNIX domain server sockets
+    * https://github.com/python-trio/trio/issues/467 - one obvious way for implementing the common multiplexed request/response pattern
   * that should probably go in external libraries (but let's hold onto the issue until an external library exists that has any plans to do it)
     * https://github.com/python-trio/trio/issues/5 - delegating work to external processes
     * https://github.com/python-trio/trio/issues/15 - more advanced debugging and introspection features
@@ -46,6 +52,8 @@ This is an attempt to systematically categorize old issues and close those which
   * https://github.com/python-trio/trio/issues/239 - tools for finding scheduler-dependent heisenbugs
   * https://github.com/python-trio/trio/issues/372 - maybe support a mechanism for getting an unused TCP/UDP port (and possibly keeping it that way?)
   * https://github.com/python-trio/trio/issues/386 - make Instrument events for nursery.start() and nursery open/close clearer
+  * https://github.com/python-trio/trio/issues/413 - add a monitor
+  * https://github.com/python-trio/trio/issues/456 - worker threads + wait_all_tasks_blocked = confusing
 * Things that trip lots of people up
   * https://github.com/python-trio/trio/issues/264 - cancel scopes and nurseries inside generators
 * Open performance/scalability questions
@@ -56,15 +64,21 @@ This is an attempt to systematically categorize old issues and close those which
   * https://github.com/python-trio/trio/issues/76 - TCP_NOTSENT_LOWAT advocacy and tweaking
   * https://github.com/python-trio/trio/issues/230 - figure out a sensible default number of threads
   * https://github.com/python-trio/trio/issues/385 - maybe use a heap instead of sorteddict to track deadlines
+  * https://github.com/python-trio/trio/issues/492 - validate serve_listeners handling of errors when overloaded
 * Open API-breaker questions
   * https://github.com/python-trio/trio/issues/53 - ParkingLot
   * https://github.com/python-trio/trio/issues/310 - what to do about the overlap between sleep(), checkpoint(), sleep_forever()?
+  * https://github.com/python-trio/trio/issues/470 - what to do about passing kwargs for the target of trio.run, nursery.start_soon, etc?
+  * https://github.com/python-trio/trio/issues/474 - don't require async functions that raise an exception to checkpoint
+  * https://github.com/python-trio/trio/issues/476 - rename trio.hazmat?
+  * https://github.com/python-trio/trio/issues/481 - expose RunVars directly?
 * Possible SSL improvements
   * https://github.com/python-trio/trio/issues/198 - cancellation robustness
   * https://github.com/python-trio/trio/issues/196 - optimize framing/packetization
   * https://github.com/python-trio/trio/issues/195 - support activating TLS mid-stream in cases where the other protocol may have overread the handshake?
   * https://github.com/python-trio/trio/issues/286 - support sessions better
   * https://github.com/python-trio/trio/issues/223 - support TLS 1.3 early data
+  * https://github.com/python-trio/trio/issues/415 - make sure not to invalidate sessions when closing with https_compatible=True
 * Small odds and ends
   * that are definitely desired
     * https://github.com/python-trio/trio/issues/11 - validate that Trio+SSL handles IDNs correctly on 3.7+
@@ -74,6 +88,9 @@ This is an attempt to systematically categorize old issues and close those which
     * https://github.com/python-trio/trio/issues/109 - use `signal.set_wakeup_fd` on POSIX too
     * https://github.com/python-trio/trio/issues/275 - support setting source interface in `open_tcp_stream`
     * https://github.com/python-trio/trio/issues/265 - handle async generator cleanup
+    * https://github.com/python-trio/trio/issues/423 - validate CancelScope.deadline more carefully
+    * https://github.com/python-trio/trio/issues/445 - fix native async generator based ACMs not being KI protected
+    * https://github.com/python-trio/trio/issues/464 - catch errors resulting from careless os.fork()
   * that still probably merit some discussion about whether to do or not / what exactly to do
     * https://github.com/python-trio/trio/issues/47 - should we handle instrument errors in a way that lets the instrument clean up?
     * https://github.com/python-trio/trio/issues/60 - maybe rename run_sync_in_worker_thread `cancellable` arg to be more descriptive?
@@ -88,13 +105,20 @@ This is an attempt to systematically categorize old issues and close those which
     * https://github.com/python-trio/trio/issues/351 - should we support micropython?
     * https://github.com/python-trio/trio/issues/356 - should it be possible to change the buffer size of a memory channel dynamically?
     * https://github.com/python-trio/trio/issues/371 - should we fold wait_send_all_might_not_block() into send_all()?
+    * https://github.com/python-trio/trio/issues/414 - support setting Stream send timeouts in terms of minimum transmission rate
+    * https://github.com/python-trio/trio/issues/479 - should we have a way to filter the hosts that open_tcp_stream connects to?
 * Documentation improvements
   * https://github.com/python-trio/trio/issues/78 - set default_role so you can write just \`foo\` rather than :meth:\`foo\`
   * https://github.com/python-trio/trio/issues/88 - document functools.partial better
   * https://github.com/python-trio/trio/issues/240 - grab bag of doc fixes
+  * https://github.com/python-trio/trio/issues/407 - add a short comprehensive index of API entry points
+  * https://github.com/python-trio/trio/issues/409 - document memory consumption of nurseries
+  * https://github.com/python-trio/trio/issues/421 - add an example of collecting results from tasks
+  * https://github.com/python-trio/trio/issues/472 - add a collection of worked examples
 * Trio developer happiness and community stuff
   * https://github.com/python-trio/trio/issues/75 - drop 3.5 support? - a comment suggests late 2019 after next Debian release
   * https://github.com/python-trio/trio/issues/880 - drop 3.5.0 and 3.5.1 support?
+  * https://github.com/python-trio/trio/issues/495 - Python 3.8 wishlist
   * https://github.com/python-trio/trio/issues/167 - do we need other interaction channels besides gitter/discourse?
   * https://github.com/python-trio/trio/issues/201 - set up a welcoming bot
   * https://github.com/python-trio/trio/issues/213 - create a vulnerability reporting procedure
