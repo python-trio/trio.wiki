@@ -1,4 +1,4 @@
-This is an attempt to systematically categorize old issues and close those which are no longer relevant. Issues below #600 have been processed so far. Please check with oremanj before adding more.
+This is an attempt to systematically categorize old issues and close those which are no longer relevant. Issues below #700 have been processed so far. Please check with oremanj before adding more.
 
 * Cancellation improvements
   * https://github.com/python-trio/trio/issues/58 - eliminate quadratic behavior
@@ -8,6 +8,11 @@ This is an attempt to systematically categorize old issues and close those which
   * https://github.com/python-trio/trio/issues/44 - make it easier to tell where a Cancelled exception came from
   * https://github.com/python-trio/trio/issues/285 - optionally save the Cancelled traceback
   * https://github.com/python-trio/trio/issues/455 - cancelled `__aexit__` handlers eat exceptions
+  * https://github.com/python-trio/trio/issues/626 - trace origin of cancellations
+  * https://github.com/python-trio/trio/issues/698 - explicitly cancelling a fail_after scope is confusing
+  * https://github.com/python-trio/trio/issues/686 - can/should we do anything about applying timeouts to sub-operations?
+  * https://github.com/python-trio/trio/issues/674 - add a readable `__str__` to Cancelled
+  * https://github.com/python-trio/trio/issues/642 - support system tasks being virtually underneath some other task's cancellation state
 * Making it easier to write/compose atomic blocking operations
   * https://github.com/python-trio/trio/issues/315 - should we call the abort_fn when rescheduling in general?
   * https://github.com/python-trio/trio/issues/242 - strategy for "nowait" and "select" operations
@@ -17,14 +22,20 @@ This is an attempt to systematically categorize old issues and close those which
   * https://github.com/python-trio/trio/issues/405 - use native traceback mutation where available
   * https://github.com/python-trio/trio/issues/408 - catch() should take an exception type
   * https://github.com/python-trio/trio/issues/416 - track preempted exceptions somehow
+  * https://github.com/python-trio/trio/issues/611 - MultiError v2
+  * https://github.com/python-trio/trio/issues/641 - MultiError.filter() pushing down tracebacks unnecessarily
 * Thread usability improvements
   * https://github.com/python-trio/trio/issues/178 - make run_sync_in_worker_thread propagate contextvars?
   * https://github.com/python-trio/trio/issues/323 - BlockingTrioPortal better support for async CMs
+  * https://github.com/python-trio/trio/issues/606 - propagating cancellation through threads
+  * https://github.com/python-trio/trio/issues/680 - make BlockingTrioPortal work with trio.Lock
+  * https://github.com/python-trio/trio/issues/648 - propagate contextvars to and from threads
 * Low-level event loop improvements
   * https://github.com/python-trio/trio/issues/40 - IOCP/kqueue monitor improvements
   * https://github.com/python-trio/trio/issues/399 - support interoperating with Qt / other GUI event loops
   * https://github.com/python-trio/trio/issues/475 - convert lowest-level I/O primitives from global functions to methods
   * https://github.com/python-trio/trio/issues/578 - improve the arbitrary kevent API
+  * https://github.com/python-trio/trio/issues/684 - support Pythonista (iOS Python environment)
   * Windows
     * https://github.com/python-trio/trio/issues/52 - use IOCP instead of select
     * https://github.com/python-trio/trio/issues/26 - think about IOCP usability
@@ -43,6 +54,7 @@ This is an attempt to systematically categorize old issues and close those which
     * https://github.com/python-trio/trio/issues/116 - zeromq support
     * https://github.com/python-trio/trio/issues/252 - helper library for services/daemons
     * https://github.com/python-trio/trio/issues/549 - support for serial ports
+    * https://github.com/python-trio/trio/issues/685 - make it easier to farm out work (trimeter?)
 * Helpers for testing/debugging
   * https://github.com/python-trio/trio/issues/15 - basic add'l debugging and introspection features
   * https://github.com/python-trio/trio/issues/77 - systematically injecting cancellations
@@ -59,8 +71,12 @@ This is an attempt to systematically categorize old issues and close those which
   * https://github.com/python-trio/trio/issues/456 - worker threads + wait_all_tasks_blocked = confusing
   * https://github.com/python-trio/trio/issues/591 - add a blocked task watchdog
   * https://github.com/python-trio/trio/issues/552 - rework how we recover from a "foreign await"
+  * https://github.com/python-trio/trio/issues/677 - trio-flavored timeit utility
+  * https://github.com/python-trio/trio/issues/672 - watch for tasks that hog the run loop without taking too long on any single tick
+  * https://github.com/python-trio/trio/issues/671 - better lint for trio programs
 * Things that trip lots of people up
   * https://github.com/python-trio/trio/issues/264 - cancel scopes and nurseries inside generators
+  * https://github.com/python-trio/trio/issues/638 - cancel scopes and nurseries inside generators, v2
 * Open performance/scalability questions
   * https://github.com/python-trio/trio/issues/6 - should we have a "thread cache"?
   * https://github.com/python-trio/trio/issues/14 - do we need batched accept / accept_nowait?
@@ -79,6 +95,9 @@ This is an attempt to systematically categorize old issues and close those which
   * https://github.com/python-trio/trio/issues/476 - rename trio.hazmat?
   * https://github.com/python-trio/trio/issues/481 - expose RunVars directly?
   * https://github.com/python-trio/trio/issues/504 - rename nurseries?
+  * https://github.com/python-trio/trio/issues/639 - rename TASK_STATUS_IGNORED?
+  * https://github.com/python-trio/trio/issues/637 - deprecate Event.clear()?
+  * https://github.com/python-trio/trio/issues/636 - Listener is at the wrong level of abstraction
 * Possible SSL improvements
   * https://github.com/python-trio/trio/issues/198 - cancellation robustness
   * https://github.com/python-trio/trio/issues/196 - optimize framing/packetization
@@ -103,6 +122,7 @@ This is an attempt to systematically categorize old issues and close those which
     * https://github.com/python-trio/trio/issues/561 - fix test helper fill_socket() on Windows
     * https://github.com/python-trio/trio/issues/550 - fix handling of Cython-based async functions
     * https://github.com/python-trio/trio/issues/542 - use less magic constructing API exports so we can be friendlier to static analysis
+    * https://github.com/python-trio/trio/issues/676 - always consider `__del__` to be KeyboardInterrupt protected
   * that still probably merit some discussion about whether to do or not / what exactly to do
     * https://github.com/python-trio/trio/issues/47 - should we handle instrument errors in a way that lets the instrument clean up?
     * https://github.com/python-trio/trio/issues/60 - maybe rename run_sync_in_worker_thread `cancellable` arg to be more descriptive?
@@ -121,6 +141,7 @@ This is an attempt to systematically categorize old issues and close those which
     * https://github.com/python-trio/trio/issues/479 - should we have a way to filter the hosts that open_tcp_stream connects to?
     * https://github.com/python-trio/trio/issues/562 - should there be a way to get an atomic batch of items from a Channel?
     * https://github.com/python-trio/trio/issues/528 - readers/writer lock?
+    * https://github.com/python-trio/trio/issues/673 - can we deal better with C libraries that set their own signal handler?
 * Documentation improvements
   * https://github.com/python-trio/trio/issues/78 - set default_role so you can write just \`foo\` rather than :meth:\`foo\`
   * https://github.com/python-trio/trio/issues/88 - document functools.partial better
@@ -139,3 +160,4 @@ This is an attempt to systematically categorize old issues and close those which
   * https://github.com/python-trio/trio/issues/220 - automated release tooling
   * https://github.com/python-trio/trio/issues/274 - clean up our test layout
   * https://github.com/python-trio/trio/issues/500 - define and document our deprecation policy
+  * https://github.com/python-trio/trio/issues/604 - we should have benchmarks
