@@ -187,7 +187,7 @@ This is an attempt to systematically categorize old issues and close those which
   * https://github.com/python-trio/trio/issues/472 - add a collection of worked examples
   * https://github.com/python-trio/trio/issues/798 - documentation on interpreting tracebacks
   * https://github.com/python-trio/trio/issues/802 - write docs on porting code to Trio
-  * https://github.com/python-trio/trio/issues/961 - clarify what is and is not guaranteed by start_soon() wrt order and soonness
+  * https://github.com/python-trio/trio/issues/970 - clarify what is and is not guaranteed by start_soon() wrt order and soonness
   * https://github.com/python-trio/trio/issues/943 - add notes on profiling Trio programs
   * https://github.com/python-trio/trio/issues/931 - documentation on interop with C/Rust libraries
 * Trio developer happiness and community stuff
