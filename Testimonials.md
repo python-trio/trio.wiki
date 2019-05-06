@@ -36,4 +36,6 @@ At some point I guess we should make a proper page of these, or highlight some o
 
 * "You've gone and made something that is to asyncio as attrs is to classes and pendulum is to datetime! [...] I've got at least 3 different problems and a few solutions for other things I am not happy with at work I'm already having ideas about approaching with trio" – https://gitter.im/python-trio/general?at=5c3d26450999400604f09a91
 
+* "Those tracebacks are beautiful! They are structured and clear and helpful, which is exactly what you want when you’re getting unexpected tracebacks. Knowing the effort that went into making them so helpful makes me feel … cared for?" – https://trio.discourse.group/t/discussion-beautiful-tracebacks-in-trio-v0-7-0/29/2?u=njs
+
 Feel free to add more :-)
