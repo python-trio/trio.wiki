@@ -38,4 +38,6 @@ At some point I guess we should make a proper page of these, or highlight some o
 
 * "Those tracebacks are beautiful! They are structured and clear and helpful, which is exactly what you want when you’re getting unexpected tracebacks. Knowing the effort that went into making them so helpful makes me feel … cared for?" – https://trio.discourse.group/t/discussion-beautiful-tracebacks-in-trio-v0-7-0/29/2?u=njs
 
+* "Wow... trio by @vorpalsmith has got to be one of the best APIs I've used in a while. Was stuck on a difficult async scenario in Python. On the verge of pulling all my hair out, a friend recommended me the Trio video from PyCon and I had it done a few minutes later :D. The abstractions that Trio uses just "makes sense". Your code effectively becomes so easy to reason about." – https://twitter.com/SeekPratik/status/1127010154178854912
+
 Feel free to add more :-)
