@@ -40,4 +40,8 @@ At some point I guess we should make a proper page of these, or highlight some o
 
 * "Wow... trio by @vorpalsmith has got to be one of the best APIs I've used in a while. Was stuck on a difficult async scenario in Python. On the verge of pulling all my hair out, a friend recommended me the Trio video from PyCon and I had it done a few minutes later :D. The abstractions that Trio uses just "makes sense". Your code effectively becomes so easy to reason about." – https://twitter.com/SeekPratik/status/1127010154178854912
 
+* I really like the trio community and technology, I'd like to keep learning about the backend and helping you guys. Right now I have project that runs on top of trio and might go into production soon so I'd like to give back! - https://github.com/python-trio/trio/pull/1513#issuecomment-632035432
+
+* By the way: thanks. Trio is a really neat project, from the code to the documentation everything is really well designed. This brings joy to my programming \o/ - https://gitter.im/python-trio/general?at=5ece0a07a91f120a6cc614fa
+
 Feel free to add more :-)
