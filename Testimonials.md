@@ -1,5 +1,9 @@
 At some point I guess we should make a proper page of these, or highlight some of them in the README or something? For now I'm just making this page to collect kind words about trio so they don't get lost:
 
+* "Personal anecdote: We have a system that talks to LetsEncrypt to manage certificates for a cluster, and that's built with Twisted because we built it like 5 years ago. And it worked great until LetsEncrypt retired their version 1 API and the library we were
+using didn't support version 2. And it was quicker and easier to learn Trio and reimplement the whole system in Trio
+from scratch, then it was to try and update the library to use the slightly different v2 API and deploy a new version of the thing we already had. So Trio is great." – @jerith at https://www.youtube.com/watch?v=y408pjAoxes&t=2203s
+
 * "Since you are here, I want to really thank you for the amazing job you've done on trio [...] I've been fighting a lot with asyncio which really made me fell like it's not a pythonic library, trio on the other hand achieved of bringing simplicity to complex things which is what Python should all be about" – https://github.com/python-trio/pytest-trio/issues/14#issuecomment-350454257
 
 * "Trio is excellent, the documentation as well" – https://github.com/python-trio/trio/issues/369#issuecomment-350393464
