@@ -24,7 +24,7 @@ from scratch, then it was to try and update the library to use the slightly diff
 
 * "I like trio very much~ It’s friendly and beautiful" – https://gitter.im/python-trio/general?at=5b16b521a45f930a6502ad30
 
-* this amazing testimonial from Donald Stufft: https://gitter.im/python-trio/general?at=5b53f400e06d7e74099420fb (if the code does succeed as part of the pypi production stack then we should write this up as like, a tiny little case study or something)
+* this amazing testimonial from Donald Stufft on deploying Trio as part of PyPI's production stack: https://gitter.im/python-trio/general?at=5b53f400e06d7e74099420fb (we should write this up as a tiny little case study or something)
 
 * "I should congratulate you; the codebase is really nice, and the people even more so!" – https://github.com/python-trio/trio/pull/575#issuecomment-411313692
 
