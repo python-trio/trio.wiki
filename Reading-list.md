@@ -27,7 +27,7 @@ Some documents that we've found interesting and inspiring. Feel free to add to t
 
   * [Supervisor docs 1](http://erlang.org/doc/man/supervisor.html), [Supervisor docs 2](http://erlang.org/doc/design_principles/sup_princ.html)
 
-* [Locking in WebKit](https://webkit.org/blog/6161/locking-in-webkit/); [parking_lot.rs](https://amanieu.github.io/parking_lot/parking_lot/index.html) – the inspiration for `trio.hazmat.ParkingLot`.
+* [Locking in WebKit](https://webkit.org/blog/6161/locking-in-webkit/); [parking_lot.rs](https://amanieu.github.io/parking_lot/parking_lot/index.html) – the inspiration for `trio.lowlevel.ParkingLot`.
 
 * [Callbacks, synchronous and asynchronous (Havoc Pennington)](https://blog.ometer.com/2011/07/24/callbacks-synchronous-and-asynchronous/): Argues that in callback-style APIs, every function that takes a callback should document whether it will be called synchronously (immediately on the current callstack) or asynchronously (from the event loop at some later tick), and that every function should pick exactly one of these, never "it depends". Good concrete examples of real systems where synchronous callbacks led to deadlocks. The terminology is a bit confusing, but this is closely analogous to trio's rule that "notification" functions should be synchronous (from the perspective of the caller, so they correspond to Havoc's "asynchronous callbacks"), and somewhat related to trio's rule that blocking functions should always yield.
 
