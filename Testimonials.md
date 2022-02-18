@@ -50,4 +50,6 @@ from scratch, then it was to try and update the library to use the slightly diff
 
 * By the way: thanks. Trio is a really neat project, from the code to the documentation everything is really well designed. This brings joy to my programming \o/ - https://gitter.im/python-trio/general?at=5ece0a07a91f120a6cc614fa
 
+* I already wrote what I think is a lot of code already using Trio — my first Python async library (I couldn't and still can't wrap my head about asyncio, and I frankly didn't have time to try hard). It's beautiful and even though I had quite some experience as a programmer, I'm writing code now that wasn't possible for me before. So for that – a big, big thank you. - https://gitter.im/python-trio/general?at=620e325b4164105ab0a1008d
+
 Feel free to add more :-)
