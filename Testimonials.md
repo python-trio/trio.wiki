@@ -1,6 +1,6 @@
 At some point I guess we should make a proper page of these, or highlight some of them in the README or something? For now I'm just making this page to collect kind words about trio so they don't get lost:
 
-* "I already wrote what I think is a lot of code already using Trio — my first Python async library [...]. It's beautiful and even though I had quite some experience as a programmer, I'm writing code now that wasn't possible for me before. So for that – a big, big, thank you." – https://gitter.im/python-trio/general?at=620e325b4164105ab0a1008d
+* "I already wrote what I think is a lot of code already using Trio — my first Python async library [...]. It's beautiful and even though I had quite some experience as a programmer, I'm writing code now that wasn't possible for me before. So for that – a big, big thank you." – https://gitter.im/python-trio/general?at=620e325b4164105ab0a1008d
 
 * "Personal anecdote: We have a system that talks to LetsEncrypt to manage certificates for a cluster, and that's built with Twisted because we built it like 5 years ago. And it worked great until LetsEncrypt retired their version 1 API and the library we were
 using didn't support version 2. And it was quicker and easier to learn Trio and reimplement the whole system in Trio
