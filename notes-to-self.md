@@ -2,6 +2,8 @@ The main trio repository used to have these files in a directory called notes-to
 
 If something in here *is* of value, it should perhaps be pulled out and put directly into the official documentation.
 
+If you want to `git blame`, or revert the removal, or check out the files, etc the files were removed in [PR #3117](https://github.com/python-trio/trio/pull/3117) so the last commit to have them was [`b914c84`](https://github.com/python-trio/trio/tree/b914c84f02bd8557545a77569a6e31fe26ff8678/notes-to-self)
+
 # afd-lab.py
 ```python
 # A little script to experiment with AFD polling.
